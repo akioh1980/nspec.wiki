@@ -20,8 +20,11 @@ import scipy as sp
 rubyも必要。
  
 ########## インストール方法################
+
 tar -xvf nspec.tar.gz
+
 ########## Hardware setup ################
+
 KEYSIGHT DSOX4024A  - ethernetHUB – PC
 の形でLANで接続する。
 使用するパソコンからオシロのIPアドレスが見えるようにする。
@@ -30,7 +33,9 @@ Import visa
 rm = visa.ResourceManager()
 rm.list_resources()
 でオシロが見えていることを確認しておく。
+
 ########## 使い方################
+
 ./nspec.py
  
 “Configuration”… 機器への接続
@@ -51,6 +56,7 @@ Scope Setup … 初期設定または測定条件ファイルの読み込み
 正しい測定条件ファイルは、まだ無いので準備する必要があります。
 
 ########## update ver 1.2 ################
+
 11/13/2018 by Akio Hoshino
 1. ./nspec.pyに send_commandを追加してコマンド１行でも送れるように改善した。
 2.  queryのreturnを得たい場合にも対応しているので、気にせずコマンドを送信できる。

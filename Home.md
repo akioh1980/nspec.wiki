@@ -1,4 +1,5 @@
 Welcome to the nspec wiki!
+
 ########## 必要なpython module  ################
 #DSO-X4024A
 from PyQt5 import QtCore, QtGui, QtWidgets
